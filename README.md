@@ -1,4 +1,4 @@
-# MUST Academic Advising System (AI 303 course project)
+# MUST Academic Advising System 
 
 Rule-based advising expert system in **SWI-Prolog** and **Python + Streamlit** for the AI, CS and IS programs.
 Course structure comes from the MUST curriculum charts. It is a student project, not an official university service; open items are listed in `docs/extraction_report.md`.
