@@ -1,0 +1,1298 @@
+{
+ "meta": {
+  "status": "CHART-EXTRACTED",
+  "version": "1.0",
+  "notice": "Transcribed from the three MUST curriculum charts; credit hours follow rules supplied by the project team. Pending faculty verification."
+ },
+ "courses": [
+  {
+   "code": "MATH101",
+   "name": "",
+   "credits": 3,
+   "credits_status": "rule",
+   "credit_basis": "Mathematics",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI",
+    "CS",
+    "IS"
+   ]
+  },
+  {
+   "code": "PHY101",
+   "name": "",
+   "credits": 3,
+   "credits_status": "rule",
+   "credit_basis": "Physics",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI",
+    "CS",
+    "IS"
+   ]
+  },
+  {
+   "code": "UCOMP101",
+   "name": "",
+   "credits": 2,
+   "credits_status": "rule",
+   "credit_basis": "Computer Skills",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI",
+    "CS",
+    "IS"
+   ]
+  },
+  {
+   "code": "CS.101",
+   "name": "",
+   "credits": 3,
+   "credits_status": "rule",
+   "credit_basis": "Computer Science (generally 3)",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI",
+    "CS",
+    "IS"
+   ]
+  },
+  {
+   "code": "CS.102",
+   "name": "",
+   "credits": 3,
+   "credits_status": "rule",
+   "credit_basis": "Computer Science (generally 3)",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI",
+    "CS",
+    "IS"
+   ]
+  },
+  {
+   "code": "UENGL101",
+   "name": "",
+   "credits": 2,
+   "credits_status": "rule",
+   "credit_basis": "English course",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI",
+    "CS",
+    "IS"
+   ]
+  },
+  {
+   "code": "UARAB101",
+   "name": "",
+   "credits": 2,
+   "credits_status": "rule",
+   "credit_basis": "Arabic course",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI",
+    "CS",
+    "IS"
+   ]
+  },
+  {
+   "code": "MATH102",
+   "name": "",
+   "credits": 3,
+   "credits_status": "rule",
+   "credit_basis": "Mathematics",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI",
+    "CS",
+    "IS"
+   ]
+  },
+  {
+   "code": "CS.103",
+   "name": "",
+   "credits": 3,
+   "credits_status": "rule",
+   "credit_basis": "Computer Science (generally 3)",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI",
+    "CS",
+    "IS"
+   ]
+  },
+  {
+   "code": "IS.101",
+   "name": "",
+   "credits": 3,
+   "credits_status": "rule",
+   "credit_basis": "Information Systems",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI",
+    "CS",
+    "IS"
+   ]
+  },
+  {
+   "code": "PHY102",
+   "name": "",
+   "credits": 3,
+   "credits_status": "rule",
+   "credit_basis": "Physics",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI",
+    "CS",
+    "IS"
+   ]
+  },
+  {
+   "code": "CS.212",
+   "name": "",
+   "credits": 3,
+   "credits_status": "rule",
+   "credit_basis": "Computer Science (generally 3)",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI",
+    "CS",
+    "IS"
+   ]
+  },
+  {
+   "code": "CS.211",
+   "name": "",
+   "credits": 3,
+   "credits_status": "rule",
+   "credit_basis": "Computer Science (generally 3)",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI",
+    "CS",
+    "IS"
+   ]
+  },
+  {
+   "code": "MATH251",
+   "name": "",
+   "credits": 3,
+   "credits_status": "rule",
+   "credit_basis": "Mathematics",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI",
+    "CS",
+    "IS"
+   ]
+  },
+  {
+   "code": "ECE202",
+   "name": "",
+   "credits": 3,
+   "credits_status": "rule",
+   "credit_basis": "ECE / embedded",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI",
+    "CS",
+    "IS"
+   ]
+  },
+  {
+   "code": "AI.201",
+   "name": "",
+   "credits": 3,
+   "credits_status": "rule",
+   "credit_basis": "Artificial Intelligence",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI",
+    "CS",
+    "IS"
+   ]
+  },
+  {
+   "code": "CS.231",
+   "name": "",
+   "credits": 3,
+   "credits_status": "rule",
+   "credit_basis": "Computer Science (generally 3)",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI",
+    "CS",
+    "IS"
+   ]
+  },
+  {
+   "code": "IS.220",
+   "name": "",
+   "credits": 3,
+   "credits_status": "rule",
+   "credit_basis": "Information Systems",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI",
+    "CS",
+    "IS"
+   ]
+  },
+  {
+   "code": "MATH241",
+   "name": "",
+   "credits": 3,
+   "credits_status": "rule",
+   "credit_basis": "Mathematics",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI",
+    "CS",
+    "IS"
+   ]
+  },
+  {
+   "code": "CS.251",
+   "name": "",
+   "credits": 3,
+   "credits_status": "rule",
+   "credit_basis": "Computer Science (generally 3)",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI",
+    "CS",
+    "IS"
+   ]
+  },
+  {
+   "code": "AI.230",
+   "name": "",
+   "credits": 3,
+   "credits_status": "rule",
+   "credit_basis": "Artificial Intelligence",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI",
+    "CS",
+    "IS"
+   ]
+  },
+  {
+   "code": "MATH301",
+   "name": "",
+   "credits": 3,
+   "credits_status": "rule",
+   "credit_basis": "Mathematics",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI",
+    "CS",
+    "IS"
+   ]
+  },
+  {
+   "code": "AI.301",
+   "name": "",
+   "credits": 3,
+   "credits_status": "rule",
+   "credit_basis": "Artificial Intelligence",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI"
+   ]
+  },
+  {
+   "code": "AI.342",
+   "name": "",
+   "credits": 3,
+   "credits_status": "rule",
+   "credit_basis": "Artificial Intelligence",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI",
+    "IS"
+   ]
+  },
+  {
+   "code": "IS.311",
+   "name": "",
+   "credits": 3,
+   "credits_status": "rule",
+   "credit_basis": "Information Systems",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI",
+    "CS",
+    "IS"
+   ]
+  },
+  {
+   "code": "CS.351",
+   "name": "",
+   "credits": 3,
+   "credits_status": "rule",
+   "credit_basis": "Computer Science (generally 3)",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI",
+    "CS",
+    "IS"
+   ]
+  },
+  {
+   "code": "AI.331",
+   "name": "",
+   "credits": 3,
+   "credits_status": "rule",
+   "credit_basis": "Artificial Intelligence",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI"
+   ]
+  },
+  {
+   "code": "AI.343",
+   "name": "",
+   "credits": 3,
+   "credits_status": "rule",
+   "credit_basis": "Artificial Intelligence",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI",
+    "CS"
+   ]
+  },
+  {
+   "code": "CS.383",
+   "name": "",
+   "credits": 3,
+   "credits_status": "rule",
+   "credit_basis": "Computer Science (generally 3)",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI",
+    "CS"
+   ]
+  },
+  {
+   "code": "CS.341",
+   "name": "",
+   "credits": 3,
+   "credits_status": "rule",
+   "credit_basis": "Computer Science (generally 3)",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI",
+    "CS",
+    "IS"
+   ]
+  },
+  {
+   "code": "CS.381",
+   "name": "",
+   "credits": 3,
+   "credits_status": "rule",
+   "credit_basis": "Computer Science (generally 3)",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI",
+    "CS",
+    "IS"
+   ]
+  },
+  {
+   "code": "AI.332",
+   "name": "",
+   "credits": 3,
+   "credits_status": "rule",
+   "credit_basis": "Artificial Intelligence",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI"
+   ]
+  },
+  {
+   "code": "AI.414",
+   "name": "",
+   "credits": 3,
+   "credits_status": "rule",
+   "credit_basis": "Artificial Intelligence",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI",
+    "CS"
+   ]
+  },
+  {
+   "code": "CS.498",
+   "name": "",
+   "credits": 3,
+   "credits_status": "rule",
+   "credit_basis": "Computer Science (generally 3)",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI",
+    "CS"
+   ]
+  },
+  {
+   "code": "AI.401",
+   "name": "",
+   "credits": 3,
+   "credits_status": "rule",
+   "credit_basis": "Artificial Intelligence",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI"
+   ]
+  },
+  {
+   "code": "AI.461",
+   "name": "",
+   "credits": 3,
+   "credits_status": "rule",
+   "credit_basis": "Artificial Intelligence",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI"
+   ]
+  },
+  {
+   "code": "AI.466",
+   "name": "",
+   "credits": 3,
+   "credits_status": "rule",
+   "credit_basis": "Artificial Intelligence",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI"
+   ]
+  },
+  {
+   "code": "AI.483",
+   "name": "",
+   "credits": 3,
+   "credits_status": "provisional",
+   "credit_basis": "Artificial Intelligence",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI",
+    "CS"
+   ]
+  },
+  {
+   "code": "AI.462",
+   "name": "",
+   "credits": 3,
+   "credits_status": "rule",
+   "credit_basis": "Artificial Intelligence",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI"
+   ]
+  },
+  {
+   "code": "CS.499",
+   "name": "",
+   "credits": 3,
+   "credits_status": "rule",
+   "credit_basis": "Computer Science (generally 3)",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI",
+    "CS"
+   ]
+  },
+  {
+   "code": "UCOMM101",
+   "name": "",
+   "credits": 2,
+   "credits_status": "rule",
+   "credit_basis": "U-prefixed university course (generally 2)",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI",
+    "CS",
+    "IS"
+   ]
+  },
+  {
+   "code": "UHUMN101",
+   "name": "",
+   "credits": 2,
+   "credits_status": "rule",
+   "credit_basis": "U-prefixed university course (generally 2)",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI",
+    "CS",
+    "IS"
+   ]
+  },
+  {
+   "code": "UHUMN102",
+   "name": "",
+   "credits": 2,
+   "credits_status": "rule",
+   "credit_basis": "U-prefixed university course (generally 2)",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI",
+    "CS",
+    "IS"
+   ]
+  },
+  {
+   "code": "UPRO101",
+   "name": "",
+   "credits": 2,
+   "credits_status": "rule",
+   "credit_basis": "U-prefixed university course (generally 2)",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI",
+    "CS",
+    "IS"
+   ]
+  },
+  {
+   "code": "UPL101",
+   "name": "",
+   "credits": 2,
+   "credits_status": "rule",
+   "credit_basis": "U-prefixed university course (generally 2)",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI",
+    "CS",
+    "IS"
+   ]
+  },
+  {
+   "code": "UFA101",
+   "name": "",
+   "credits": 2,
+   "credits_status": "rule",
+   "credit_basis": "U-prefixed university course (generally 2)",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI",
+    "CS",
+    "IS"
+   ]
+  },
+  {
+   "code": "UCNI101",
+   "name": "",
+   "credits": 2,
+   "credits_status": "rule",
+   "credit_basis": "U-prefixed university course (generally 2)",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI",
+    "CS",
+    "IS"
+   ]
+  },
+  {
+   "code": "UMART101",
+   "name": "",
+   "credits": 2,
+   "credits_status": "rule",
+   "credit_basis": "U-prefixed university course (generally 2)",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI",
+    "CS",
+    "IS"
+   ]
+  },
+  {
+   "code": "UEGY101",
+   "name": "",
+   "credits": 2,
+   "credits_status": "rule",
+   "credit_basis": "U-prefixed university course (generally 2)",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI",
+    "CS",
+    "IS"
+   ]
+  },
+  {
+   "code": "UPA101",
+   "name": "",
+   "credits": 2,
+   "credits_status": "rule",
+   "credit_basis": "U-prefixed university course (generally 2)",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI",
+    "CS",
+    "IS"
+   ]
+  },
+  {
+   "code": "ULM101",
+   "name": "",
+   "credits": 2,
+   "credits_status": "rule",
+   "credit_basis": "U-prefixed university course (generally 2)",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI",
+    "CS",
+    "IS"
+   ]
+  },
+  {
+   "code": "UPES101",
+   "name": "",
+   "credits": 2,
+   "credits_status": "rule",
+   "credit_basis": "U-prefixed university course (generally 2)",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI",
+    "CS",
+    "IS"
+   ]
+  },
+  {
+   "code": "UCC101",
+   "name": "",
+   "credits": 2,
+   "credits_status": "rule",
+   "credit_basis": "U-prefixed university course (generally 2)",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI",
+    "CS",
+    "IS"
+   ]
+  },
+  {
+   "code": "UWEB101",
+   "name": "",
+   "credits": 2,
+   "credits_status": "rule",
+   "credit_basis": "U-prefixed university course (generally 2)",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI",
+    "CS",
+    "IS"
+   ]
+  },
+  {
+   "code": "CS.371",
+   "name": "",
+   "credits": 3,
+   "credits_status": "provisional",
+   "credit_basis": "Computer Science (generally 3)",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI",
+    "CS",
+    "IS"
+   ]
+  },
+  {
+   "code": "AI.303",
+   "name": "",
+   "credits": 3,
+   "credits_status": "provisional",
+   "credit_basis": "Artificial Intelligence",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI"
+   ]
+  },
+  {
+   "code": "AI.352",
+   "name": "",
+   "credits": 3,
+   "credits_status": "provisional",
+   "credit_basis": "Artificial Intelligence",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI"
+   ]
+  },
+  {
+   "code": "AI.402",
+   "name": "",
+   "credits": 3,
+   "credits_status": "provisional",
+   "credit_basis": "Artificial Intelligence",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI"
+   ]
+  },
+  {
+   "code": "AI.412",
+   "name": "",
+   "credits": 3,
+   "credits_status": "provisional",
+   "credit_basis": "Artificial Intelligence",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI"
+   ]
+  },
+  {
+   "code": "AI.441",
+   "name": "",
+   "credits": 3,
+   "credits_status": "provisional",
+   "credit_basis": "Artificial Intelligence",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI"
+   ]
+  },
+  {
+   "code": "AI.442",
+   "name": "",
+   "credits": 3,
+   "credits_status": "provisional",
+   "credit_basis": "Artificial Intelligence",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI"
+   ]
+  },
+  {
+   "code": "AI.445",
+   "name": "",
+   "credits": 3,
+   "credits_status": "provisional",
+   "credit_basis": "Artificial Intelligence",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI"
+   ]
+  },
+  {
+   "code": "AI.446",
+   "name": "",
+   "credits": 3,
+   "credits_status": "provisional",
+   "credit_basis": "Artificial Intelligence",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI"
+   ]
+  },
+  {
+   "code": "AI.449",
+   "name": "",
+   "credits": 3,
+   "credits_status": "provisional",
+   "credit_basis": "Artificial Intelligence",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI"
+   ]
+  },
+  {
+   "code": "AI.464",
+   "name": "",
+   "credits": 3,
+   "credits_status": "provisional",
+   "credit_basis": "Artificial Intelligence",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI",
+    "CS"
+   ]
+  },
+  {
+   "code": "AI.465",
+   "name": "",
+   "credits": 3,
+   "credits_status": "provisional",
+   "credit_basis": "Artificial Intelligence",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI"
+   ]
+  },
+  {
+   "code": "TRAINING",
+   "name": "",
+   "credits": null,
+   "credits_status": "unknown",
+   "credit_basis": "Not given by the charts or the supplied rules",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "AI",
+    "CS",
+    "IS"
+   ]
+  },
+  {
+   "code": "CS.302",
+   "name": "",
+   "credits": 3,
+   "credits_status": "rule",
+   "credit_basis": "Computer Science (generally 3)",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "CS"
+   ]
+  },
+  {
+   "code": "CS.321",
+   "name": "",
+   "credits": 3,
+   "credits_status": "rule",
+   "credit_basis": "Computer Science (generally 3)",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "CS"
+   ]
+  },
+  {
+   "code": "IS.341",
+   "name": "",
+   "credits": 3,
+   "credits_status": "rule",
+   "credit_basis": "Information Systems",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "CS",
+    "IS"
+   ]
+  },
+  {
+   "code": "CS.401",
+   "name": "",
+   "credits": 3,
+   "credits_status": "rule",
+   "credit_basis": "Computer Science (generally 3)",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "CS"
+   ]
+  },
+  {
+   "code": "CS.411",
+   "name": "",
+   "credits": 3,
+   "credits_status": "rule",
+   "credit_basis": "Computer Science (generally 3)",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "CS"
+   ]
+  },
+  {
+   "code": "CS.482",
+   "name": "",
+   "credits": 3,
+   "credits_status": "provisional",
+   "credit_basis": "Computer Science (generally 3)",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "CS",
+    "IS"
+   ]
+  },
+  {
+   "code": "CS.481",
+   "name": "",
+   "credits": 3,
+   "credits_status": "rule",
+   "credit_basis": "Computer Science (generally 3)",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "CS"
+   ]
+  },
+  {
+   "code": "CS.452",
+   "name": "",
+   "credits": 3,
+   "credits_status": "rule",
+   "credit_basis": "Computer Science (generally 3)",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "CS"
+   ]
+  },
+  {
+   "code": "CS.484",
+   "name": "",
+   "credits": 3,
+   "credits_status": "provisional",
+   "credit_basis": "Computer Science (generally 3)",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "CS",
+    "IS"
+   ]
+  },
+  {
+   "code": "CS.311",
+   "name": "",
+   "credits": 3,
+   "credits_status": "provisional",
+   "credit_basis": "Computer Science (generally 3)",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "CS"
+   ]
+  },
+  {
+   "code": "CS.312",
+   "name": "",
+   "credits": 3,
+   "credits_status": "provisional",
+   "credit_basis": "Computer Science (generally 3)",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "CS",
+    "IS"
+   ]
+  },
+  {
+   "code": "CS.441",
+   "name": "",
+   "credits": 3,
+   "credits_status": "provisional",
+   "credit_basis": "Computer Science (generally 3)",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "CS",
+    "IS"
+   ]
+  },
+  {
+   "code": "CS.442",
+   "name": "",
+   "credits": 3,
+   "credits_status": "provisional",
+   "credit_basis": "Computer Science (generally 3)",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "CS",
+    "IS"
+   ]
+  },
+  {
+   "code": "CS.451",
+   "name": "",
+   "credits": 3,
+   "credits_status": "provisional",
+   "credit_basis": "Computer Science (generally 3)",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "CS"
+   ]
+  },
+  {
+   "code": "IS.321",
+   "name": "",
+   "credits": 3,
+   "credits_status": "provisional",
+   "credit_basis": "Information Systems",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "CS",
+    "IS"
+   ]
+  },
+  {
+   "code": "IS.322",
+   "name": "",
+   "credits": 3,
+   "credits_status": "provisional",
+   "credit_basis": "Information Systems",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "CS",
+    "IS"
+   ]
+  },
+  {
+   "code": "IS.431",
+   "name": "",
+   "credits": 3,
+   "credits_status": "provisional",
+   "credit_basis": "Information Systems",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "CS",
+    "IS"
+   ]
+  },
+  {
+   "code": "IS.301",
+   "name": "",
+   "credits": 3,
+   "credits_status": "rule",
+   "credit_basis": "Information Systems",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "IS"
+   ]
+  },
+  {
+   "code": "IS.421",
+   "name": "",
+   "credits": 3,
+   "credits_status": "rule",
+   "credit_basis": "Information Systems",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "IS"
+   ]
+  },
+  {
+   "code": "IS.498",
+   "name": "",
+   "credits": 3,
+   "credits_status": "rule",
+   "credit_basis": "Information Systems",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "IS"
+   ]
+  },
+  {
+   "code": "IS.401",
+   "name": "",
+   "credits": 3,
+   "credits_status": "rule",
+   "credit_basis": "Information Systems",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "IS"
+   ]
+  },
+  {
+   "code": "IS.402",
+   "name": "",
+   "credits": 3,
+   "credits_status": "rule",
+   "credit_basis": "Information Systems",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "IS"
+   ]
+  },
+  {
+   "code": "IS.467",
+   "name": "",
+   "credits": 3,
+   "credits_status": "rule",
+   "credit_basis": "Information Systems",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "IS"
+   ]
+  },
+  {
+   "code": "IS.432",
+   "name": "",
+   "credits": 3,
+   "credits_status": "rule",
+   "credit_basis": "Information Systems",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "IS"
+   ]
+  },
+  {
+   "code": "IS.499",
+   "name": "",
+   "credits": 3,
+   "credits_status": "rule",
+   "credit_basis": "Information Systems",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "IS"
+   ]
+  },
+  {
+   "code": "IS.466",
+   "name": "",
+   "credits": 3,
+   "credits_status": "rule",
+   "credit_basis": "Information Systems",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "IS"
+   ]
+  },
+  {
+   "code": "IS.343",
+   "name": "",
+   "credits": 3,
+   "credits_status": "provisional",
+   "credit_basis": "Information Systems",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "IS"
+   ]
+  },
+  {
+   "code": "IS.361",
+   "name": "",
+   "credits": 3,
+   "credits_status": "provisional",
+   "credit_basis": "Information Systems",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "IS"
+   ]
+  },
+  {
+   "code": "IS.411",
+   "name": "",
+   "credits": 3,
+   "credits_status": "provisional",
+   "credit_basis": "Information Systems",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "IS"
+   ]
+  },
+  {
+   "code": "IS.413",
+   "name": "",
+   "credits": 3,
+   "credits_status": "provisional",
+   "credit_basis": "Information Systems",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "IS"
+   ]
+  },
+  {
+   "code": "IS.462",
+   "name": "",
+   "credits": 3,
+   "credits_status": "provisional",
+   "credit_basis": "Information Systems",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "IS"
+   ]
+  },
+  {
+   "code": "IS.471",
+   "name": "",
+   "credits": 3,
+   "credits_status": "provisional",
+   "credit_basis": "Information Systems",
+   "offered": null,
+   "description": "",
+   "sources": [
+    "IS"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,344 @@
+{
+ "meta": {
+  "status": "CHART-EXTRACTED",
+  "version": "1.0",
+  "notice": "Transcribed from the three MUST curriculum charts; credit hours follow rules supplied by the project team. Pending faculty verification."
+ },
+ "requirements": [
+  {
+   "program": "AI",
+   "total_credits": 140,
+   "total_source": "Stated by the project team",
+   "categories": [
+    {
+     "id": "core",
+     "name": "Core courses",
+     "type": "mandatory",
+     "courses": [
+      "MATH101",
+      "PHY101",
+      "UCOMP101",
+      "CS.101",
+      "CS.102",
+      "UENGL101",
+      "UARAB101",
+      "MATH102",
+      "CS.103",
+      "IS.101",
+      "PHY102",
+      "CS.212",
+      "CS.211",
+      "MATH251",
+      "ECE202",
+      "AI.201",
+      "CS.231",
+      "IS.220",
+      "MATH241",
+      "CS.251",
+      "AI.230",
+      "MATH301",
+      "AI.301",
+      "AI.342",
+      "IS.311",
+      "CS.351",
+      "AI.331",
+      "AI.343",
+      "CS.383",
+      "CS.341",
+      "CS.381",
+      "AI.332",
+      "AI.414",
+      "CS.498",
+      "AI.401",
+      "AI.461",
+      "AI.466",
+      "AI.483",
+      "AI.462",
+      "CS.499"
+     ]
+    },
+    {
+     "id": "UE",
+     "name": "University Electives (UE)",
+     "type": "elective",
+     "required_courses": 3,
+     "courses": [
+      "UCOMM101",
+      "UHUMN101",
+      "UHUMN102",
+      "UPRO101",
+      "UPL101",
+      "UFA101",
+      "UCNI101"
+     ]
+    },
+    {
+     "id": "OC",
+     "name": "Optional Courses (OC)",
+     "type": "elective",
+     "required_courses": 3,
+     "courses": [
+      "UMART101",
+      "UEGY101",
+      "UPA101",
+      "ULM101",
+      "UPES101",
+      "UCC101",
+      "UWEB101"
+     ]
+    },
+    {
+     "id": "EC",
+     "name": "Elective Courses (EC)",
+     "type": "elective",
+     "required_courses": 4,
+     "courses": [
+      "CS.371",
+      "AI.303",
+      "AI.352",
+      "AI.402",
+      "AI.412",
+      "AI.441",
+      "AI.442",
+      "AI.445",
+      "AI.446",
+      "AI.449",
+      "AI.464",
+      "AI.465"
+     ]
+    },
+    {
+     "id": "training",
+     "name": "Training",
+     "type": "mandatory",
+     "courses": [
+      "TRAINING"
+     ]
+    }
+   ]
+  },
+  {
+   "program": "CS",
+   "total_credits": null,
+   "total_source": "Not supplied",
+   "categories": [
+    {
+     "id": "core",
+     "name": "Core courses",
+     "type": "mandatory",
+     "courses": [
+      "MATH101",
+      "PHY101",
+      "UCOMP101",
+      "CS.101",
+      "CS.102",
+      "UENGL101",
+      "UARAB101",
+      "MATH102",
+      "CS.103",
+      "IS.101",
+      "PHY102",
+      "CS.212",
+      "MATH251",
+      "CS.211",
+      "ECE202",
+      "AI.201",
+      "CS.231",
+      "MATH241",
+      "IS.220",
+      "CS.251",
+      "AI.230",
+      "MATH301",
+      "CS.302",
+      "IS.311",
+      "CS.321",
+      "CS.351",
+      "AI.343",
+      "CS.383",
+      "CS.341",
+      "IS.341",
+      "CS.381",
+      "AI.414",
+      "CS.401",
+      "CS.498",
+      "CS.411",
+      "CS.482",
+      "CS.481",
+      "CS.499",
+      "CS.452",
+      "CS.484"
+     ]
+    },
+    {
+     "id": "UE",
+     "name": "University Electives (UE)",
+     "type": "elective",
+     "required_courses": 3,
+     "courses": [
+      "UCOMM101",
+      "UHUMN101",
+      "UHUMN102",
+      "UPRO101",
+      "UPL101",
+      "UFA101",
+      "UCNI101"
+     ]
+    },
+    {
+     "id": "OC",
+     "name": "Optional Courses (OC)",
+     "type": "elective",
+     "required_courses": 3,
+     "courses": [
+      "UMART101",
+      "UEGY101",
+      "UPA101",
+      "ULM101",
+      "UPES101",
+      "UCC101",
+      "UWEB101"
+     ]
+    },
+    {
+     "id": "EC",
+     "name": "Elective Courses (EC)",
+     "type": "elective",
+     "required_courses": 4,
+     "courses": [
+      "CS.311",
+      "CS.312",
+      "CS.371",
+      "CS.441",
+      "CS.442",
+      "CS.451",
+      "IS.321",
+      "IS.322",
+      "IS.431",
+      "AI.483",
+      "AI.464"
+     ]
+    },
+    {
+     "id": "training",
+     "name": "Training",
+     "type": "mandatory",
+     "courses": [
+      "TRAINING"
+     ]
+    }
+   ]
+  },
+  {
+   "program": "IS",
+   "total_credits": null,
+   "total_source": "Not supplied",
+   "categories": [
+    {
+     "id": "core",
+     "name": "Core courses",
+     "type": "mandatory",
+     "courses": [
+      "MATH101",
+      "PHY101",
+      "UCOMP101",
+      "CS.101",
+      "CS.102",
+      "UENGL101",
+      "UARAB101",
+      "MATH102",
+      "CS.103",
+      "IS.101",
+      "PHY102",
+      "CS.212",
+      "MATH251",
+      "CS.211",
+      "ECE202",
+      "CS.231",
+      "AI.201",
+      "IS.220",
+      "MATH241",
+      "CS.251",
+      "AI.230",
+      "MATH301",
+      "AI.342",
+      "IS.311",
+      "IS.301",
+      "CS.351",
+      "IS.322",
+      "CS.341",
+      "IS.341",
+      "IS.321",
+      "CS.381",
+      "IS.421",
+      "IS.498",
+      "IS.401",
+      "IS.402",
+      "IS.467",
+      "IS.431",
+      "IS.432",
+      "IS.499",
+      "IS.466"
+     ]
+    },
+    {
+     "id": "UE",
+     "name": "University Electives (UE)",
+     "type": "elective",
+     "required_courses": 3,
+     "courses": [
+      "UCOMM101",
+      "UHUMN101",
+      "UHUMN102",
+      "UPRO101",
+      "UPL101",
+      "UFA101",
+      "UCNI101"
+     ]
+    },
+    {
+     "id": "OC",
+     "name": "Optional Courses (OC)",
+     "type": "elective",
+     "required_courses": 3,
+     "courses": [
+      "UMART101",
+      "UEGY101",
+      "UPA101",
+      "ULM101",
+      "UPES101",
+      "UCC101",
+      "UWEB101"
+     ]
+    },
+    {
+     "id": "EC",
+     "name": "Elective Courses (EC)",
+     "type": "elective",
+     "required_courses": 4,
+     "courses": [
+      "CS.371",
+      "CS.312",
+      "CS.441",
+      "CS.442",
+      "CS.482",
+      "CS.484",
+      "IS.343",
+      "IS.361",
+      "IS.411",
+      "IS.413",
+      "IS.462",
+      "IS.471"
+     ]
+    },
+    {
+     "id": "training",
+     "name": "Training",
+     "type": "mandatory",
+     "courses": [
+      "TRAINING"
+     ]
+    }
+   ]
+  }
+ ]
+}

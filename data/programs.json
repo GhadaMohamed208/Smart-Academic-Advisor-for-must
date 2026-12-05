@@ -1,0 +1,24 @@
+{
+ "meta": {
+  "status": "CHART-EXTRACTED",
+  "version": "1.0",
+  "notice": "Transcribed from the three MUST curriculum charts; credit hours follow rules supplied by the project team. Pending faculty verification."
+ },
+ "programs": [
+  {
+   "id": "AI",
+   "name": "Artificial Intelligence",
+   "description": ""
+  },
+  {
+   "id": "CS",
+   "name": "Computer Science",
+   "description": ""
+  },
+  {
+   "id": "IS",
+   "name": "Information Systems",
+   "description": ""
+  }
+ ]
+}

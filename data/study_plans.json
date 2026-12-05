@@ -1,0 +1,289 @@
+{
+ "meta": {
+  "status": "CHART-EXTRACTED",
+  "version": "1.0",
+  "notice": "Transcribed from the three MUST curriculum charts; credit hours follow rules supplied by the project team. Pending faculty verification."
+ },
+ "plans": [
+  {
+   "program": "AI",
+   "source": "Artificial Intelligence Major chart (IMG_5784.jpeg)",
+   "semesters": [
+    [
+     "MATH101",
+     "PHY101",
+     "UCOMP101",
+     "CS.101",
+     "CS.102",
+     "UENGL101",
+     "UARAB101"
+    ],
+    [
+     "MATH102",
+     "CS.103",
+     "IS.101",
+     "PHY102"
+    ],
+    [
+     "CS.212",
+     "CS.211",
+     "MATH251",
+     "ECE202"
+    ],
+    [
+     "AI.201",
+     "CS.231",
+     "IS.220",
+     "MATH241",
+     "CS.251",
+     "AI.230"
+    ],
+    [
+     "MATH301",
+     "AI.301",
+     "AI.342",
+     "IS.311",
+     "CS.351",
+     "AI.331"
+    ],
+    [
+     "AI.343",
+     "CS.383",
+     "CS.341",
+     "CS.381",
+     "AI.332"
+    ],
+    [
+     "AI.414",
+     "CS.498",
+     "AI.401",
+     "AI.461"
+    ],
+    [
+     "AI.466",
+     "AI.483",
+     "AI.462",
+     "CS.499",
+     "TRAINING"
+    ]
+   ],
+   "slots": [
+    {
+     "semester": 2,
+     "category": "UE",
+     "count": 3
+    },
+    {
+     "semester": 3,
+     "category": "OC",
+     "count": 3
+    },
+    {
+     "semester": 6,
+     "category": "EC",
+     "count": 1
+    },
+    {
+     "semester": 7,
+     "category": "EC",
+     "count": 2
+    },
+    {
+     "semester": 8,
+     "category": "EC",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "program": "CS",
+   "source": "Computer Science Major chart (1796477728304_image.jpeg)",
+   "semesters": [
+    [
+     "MATH101",
+     "PHY101",
+     "UCOMP101",
+     "CS.101",
+     "CS.102",
+     "UENGL101",
+     "UARAB101"
+    ],
+    [
+     "MATH102",
+     "CS.103",
+     "IS.101",
+     "PHY102"
+    ],
+    [
+     "CS.212",
+     "MATH251",
+     "CS.211",
+     "ECE202"
+    ],
+    [
+     "AI.201",
+     "CS.231",
+     "MATH241",
+     "IS.220",
+     "CS.251",
+     "AI.230"
+    ],
+    [
+     "MATH301",
+     "CS.302",
+     "IS.311",
+     "CS.321",
+     "CS.351"
+    ],
+    [
+     "AI.343",
+     "CS.383",
+     "CS.341",
+     "IS.341",
+     "CS.381"
+    ],
+    [
+     "AI.414",
+     "CS.401",
+     "CS.498",
+     "CS.411",
+     "CS.482"
+    ],
+    [
+     "CS.481",
+     "CS.499",
+     "CS.452",
+     "CS.484",
+     "TRAINING"
+    ]
+   ],
+   "slots": [
+    {
+     "semester": 2,
+     "category": "UE",
+     "count": 3
+    },
+    {
+     "semester": 3,
+     "category": "OC",
+     "count": 3
+    },
+    {
+     "semester": 5,
+     "category": "EC",
+     "count": 1
+    },
+    {
+     "semester": 6,
+     "category": "EC",
+     "count": 1
+    },
+    {
+     "semester": 7,
+     "category": "EC",
+     "count": 1
+    },
+    {
+     "semester": 8,
+     "category": "EC",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "program": "IS",
+   "source": "Information Systems Major chart (1796477640739_image.jpeg)",
+   "semesters": [
+    [
+     "MATH101",
+     "PHY101",
+     "UCOMP101",
+     "CS.101",
+     "CS.102",
+     "UENGL101",
+     "UARAB101"
+    ],
+    [
+     "MATH102",
+     "CS.103",
+     "IS.101",
+     "PHY102"
+    ],
+    [
+     "CS.212",
+     "MATH251",
+     "CS.211",
+     "ECE202"
+    ],
+    [
+     "CS.231",
+     "AI.201",
+     "IS.220",
+     "MATH241",
+     "CS.251",
+     "AI.230"
+    ],
+    [
+     "MATH301",
+     "AI.342",
+     "IS.311",
+     "IS.301",
+     "CS.351"
+    ],
+    [
+     "IS.322",
+     "CS.341",
+     "IS.341",
+     "IS.321",
+     "CS.381"
+    ],
+    [
+     "IS.421",
+     "IS.498",
+     "IS.401",
+     "IS.402",
+     "IS.467"
+    ],
+    [
+     "IS.431",
+     "IS.432",
+     "IS.499",
+     "IS.466",
+     "TRAINING"
+    ]
+   ],
+   "slots": [
+    {
+     "semester": 2,
+     "category": "UE",
+     "count": 3
+    },
+    {
+     "semester": 3,
+     "category": "OC",
+     "count": 3
+    },
+    {
+     "semester": 5,
+     "category": "EC",
+     "count": 1
+    },
+    {
+     "semester": 6,
+     "category": "EC",
+     "count": 1
+    },
+    {
+     "semester": 7,
+     "category": "EC",
+     "count": 1
+    },
+    {
+     "semester": 8,
+     "category": "EC",
+     "count": 1
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "meta": {
+  "status": "CHART-EXTRACTED",
+  "version": "1.0",
+  "notice": "Transcribed from the three MUST curriculum charts; credit hours follow rules supplied by the project team. Pending faculty verification."
+ },
+ "note": "Project-defined guidance heuristics. Not an official admission or transfer rule.",
+ "questions": [
+  {
+   "id": "programming",
+   "text": "I enjoy writing and debugging programs",
+   "weights": {
+    "AI": 2,
+    "CS": 3,
+    "IS": 1
+   }
+  },
+  {
+   "id": "math",
+   "text": "I enjoy mathematics and statistics",
+   "weights": {
+    "AI": 3,
+    "CS": 2,
+    "IS": 0
+   }
+  },
+  {
+   "id": "ai",
+   "text": "I am interested in intelligent systems and machine learning",
+   "weights": {
+    "AI": 4,
+    "CS": 1,
+    "IS": 0
+   }
+  },
+  {
+   "id": "systems",
+   "text": "I like operating systems, networks and how computers work",
+   "weights": {
+    "AI": 0,
+    "CS": 4,
+    "IS": 1
+   }
+  },
+  {
+   "id": "databases",
+   "text": "I like databases and organising information",
+   "weights": {
+    "AI": 1,
+    "CS": 1,
+    "IS": 4
+   }
+  },
+  {
+   "id": "business",
+   "text": "I am interested in how organisations use technology",
+   "weights": {
+    "AI": 0,
+    "CS": 0,
+    "IS": 4
+   }
+  },
+  {
+   "id": "data_career",
+   "text": "I want a career building models from data",
+   "weights": {
+    "AI": 4,
+    "CS": 1,
+    "IS": 1
+   }
+  },
+  {
+   "id": "software_career",
+   "text": "I want a career building software and infrastructure",
+   "weights": {
+    "AI": 1,
+    "CS": 4,
+    "IS": 1
+   }
+  },
+  {
+   "id": "analyst_career",
+   "text": "I want a career as a systems or business analyst",
+   "weights": {
+    "AI": 0,
+    "CS": 0,
+    "IS": 4
+   }
+  }
+ ]
+}

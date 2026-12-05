@@ -1,0 +1,34 @@
+{
+ "meta": {
+  "status": "CHART-EXTRACTED",
+  "version": "1.0",
+  "notice": "Transcribed from the three MUST curriculum charts; credit hours follow rules supplied by the project team. Pending faculty verification."
+ },
+ "planning": {
+  "load": {
+   "Fall": 18,
+   "Spring": 18
+  },
+  "basis": "Usual semester load shown by the charts. NOT an official registration limit."
+ },
+ "graduation": {
+  "min_gpa": null,
+  "nominal_semesters": 8
+ },
+ "academic_standing": null,
+ "unknown_conditions": [
+  "TRAINING"
+ ],
+ "needs_confirmation": [
+  "Which single elective is worth 2 credit hours. Until then every elective keeps the general value.",
+  "Training: credit hours, eligibility conditions and when it may be taken.",
+  "Total graduation credit hours for CS and IS.",
+  "AI: the chart slots add up to 141 credits at the supplied values; 140 fits if one 3-credit elective is 2 and Training carries 0. Please confirm.",
+  "Minimum GPA for graduation, official registration limits (minimum, maximum, summer) and academic standing rules.",
+  "Where an arrow box lists two prerequisites, both are treated as required (not either one).",
+  "AI.342: the IS chart draws arrows from AI.201 and CS.212; the AI chart only from AI.201. Each program follows its own chart.",
+  "CS.498, CS.499, IS.498, IS.499 and courses without arrows may have conditions not drawn on the charts.",
+  "Course names, descriptions, offering terms and corequisites were not supplied.",
+  "UE and OC credit values follow the general 2-credit rule for U-prefixed courses."
+ ]
+}

@@ -1,0 +1,1173 @@
+{
+ "meta": {
+  "status": "CHART-EXTRACTED",
+  "version": "1.0",
+  "notice": "Transcribed from the three MUST curriculum charts; credit hours follow rules supplied by the project team. Pending faculty verification."
+ },
+ "prerequisites": [
+  {
+   "program": "AI",
+   "course": "MATH102",
+   "requires": [
+    "MATH101"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Artificial Intelligence Major chart (IMG_5784.jpeg)"
+  },
+  {
+   "program": "AI",
+   "course": "CS.212",
+   "requires": [
+    "CS.102"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Artificial Intelligence Major chart (IMG_5784.jpeg)"
+  },
+  {
+   "program": "AI",
+   "course": "CS.103",
+   "requires": [
+    "CS.102"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Artificial Intelligence Major chart (IMG_5784.jpeg)"
+  },
+  {
+   "program": "AI",
+   "course": "CS.211",
+   "requires": [
+    "CS.102"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Artificial Intelligence Major chart (IMG_5784.jpeg)"
+  },
+  {
+   "program": "AI",
+   "course": "ECE202",
+   "requires": [
+    "PHY102"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Artificial Intelligence Major chart (IMG_5784.jpeg)"
+  },
+  {
+   "program": "AI",
+   "course": "MATH301",
+   "requires": [
+    "MATH102"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Artificial Intelligence Major chart (IMG_5784.jpeg)"
+  },
+  {
+   "program": "AI",
+   "course": "CS.251",
+   "requires": [
+    "ECE202"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Artificial Intelligence Major chart (IMG_5784.jpeg)"
+  },
+  {
+   "program": "AI",
+   "course": "AI.230",
+   "requires": [
+    "ECE202"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Artificial Intelligence Major chart (IMG_5784.jpeg)"
+  },
+  {
+   "program": "AI",
+   "course": "AI.201",
+   "requires": [
+    "CS.212"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Artificial Intelligence Major chart (IMG_5784.jpeg)"
+  },
+  {
+   "program": "AI",
+   "course": "CS.231",
+   "requires": [
+    "CS.212"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Artificial Intelligence Major chart (IMG_5784.jpeg)"
+  },
+  {
+   "program": "AI",
+   "course": "IS.220",
+   "requires": [
+    "CS.212"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Artificial Intelligence Major chart (IMG_5784.jpeg)"
+  },
+  {
+   "program": "AI",
+   "course": "IS.311",
+   "requires": [
+    "IS.220"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Artificial Intelligence Major chart (IMG_5784.jpeg)"
+  },
+  {
+   "program": "AI",
+   "course": "CS.341",
+   "requires": [
+    "IS.311",
+    "CS.103"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Artificial Intelligence Major chart (IMG_5784.jpeg)"
+  },
+  {
+   "program": "AI",
+   "course": "CS.351",
+   "requires": [
+    "CS.251"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Artificial Intelligence Major chart (IMG_5784.jpeg)"
+  },
+  {
+   "program": "AI",
+   "course": "CS.381",
+   "requires": [
+    "CS.251"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Artificial Intelligence Major chart (IMG_5784.jpeg)"
+  },
+  {
+   "program": "AI",
+   "course": "AI.301",
+   "requires": [
+    "AI.201"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Artificial Intelligence Major chart (IMG_5784.jpeg)"
+  },
+  {
+   "program": "AI",
+   "course": "AI.342",
+   "requires": [
+    "AI.201"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Artificial Intelligence Major chart (IMG_5784.jpeg)"
+  },
+  {
+   "program": "AI",
+   "course": "AI.331",
+   "requires": [
+    "AI.230"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Artificial Intelligence Major chart (IMG_5784.jpeg)"
+  },
+  {
+   "program": "AI",
+   "course": "AI.343",
+   "requires": [
+    "AI.201",
+    "MATH301"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Artificial Intelligence Major chart (IMG_5784.jpeg)"
+  },
+  {
+   "program": "AI",
+   "course": "CS.383",
+   "requires": [
+    "MATH301",
+    "CS.212"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Artificial Intelligence Major chart (IMG_5784.jpeg)"
+  },
+  {
+   "program": "AI",
+   "course": "AI.332",
+   "requires": [
+    "AI.331"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Artificial Intelligence Major chart (IMG_5784.jpeg)"
+  },
+  {
+   "program": "AI",
+   "course": "AI.414",
+   "requires": [
+    "AI.201",
+    "CS.231"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Artificial Intelligence Major chart (IMG_5784.jpeg)"
+  },
+  {
+   "program": "AI",
+   "course": "AI.461",
+   "requires": [
+    "AI.230"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Artificial Intelligence Major chart (IMG_5784.jpeg)"
+  },
+  {
+   "program": "AI",
+   "course": "AI.466",
+   "requires": [
+    "MATH301",
+    "AI.201"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Artificial Intelligence Major chart (IMG_5784.jpeg)"
+  },
+  {
+   "program": "AI",
+   "course": "AI.483",
+   "requires": [
+    "CS.383",
+    "AI.201"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Artificial Intelligence Major chart (IMG_5784.jpeg)"
+  },
+  {
+   "program": "AI",
+   "course": "AI.462",
+   "requires": [
+    "AI.201"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Artificial Intelligence Major chart (IMG_5784.jpeg)"
+  },
+  {
+   "program": "AI",
+   "course": "CS.499",
+   "requires": [
+    "CS.498"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Artificial Intelligence Major chart (IMG_5784.jpeg)"
+  },
+  {
+   "program": "AI",
+   "course": "CS.371",
+   "requires": [
+    "MATH241",
+    "CS.102"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Artificial Intelligence Major chart (IMG_5784.jpeg)"
+  },
+  {
+   "program": "AI",
+   "course": "AI.303",
+   "requires": [
+    "AI.201"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Artificial Intelligence Major chart (IMG_5784.jpeg)"
+  },
+  {
+   "program": "AI",
+   "course": "AI.352",
+   "requires": [
+    "AI.301",
+    "AI.230"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Artificial Intelligence Major chart (IMG_5784.jpeg)"
+  },
+  {
+   "program": "AI",
+   "course": "AI.402",
+   "requires": [
+    "AI.301",
+    "CS.231"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Artificial Intelligence Major chart (IMG_5784.jpeg)"
+  },
+  {
+   "program": "AI",
+   "course": "AI.412",
+   "requires": [
+    "AI.301"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Artificial Intelligence Major chart (IMG_5784.jpeg)"
+  },
+  {
+   "program": "AI",
+   "course": "AI.441",
+   "requires": [
+    "AI.301"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Artificial Intelligence Major chart (IMG_5784.jpeg)"
+  },
+  {
+   "program": "AI",
+   "course": "AI.442",
+   "requires": [
+    "AI.201"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Artificial Intelligence Major chart (IMG_5784.jpeg)"
+  },
+  {
+   "program": "AI",
+   "course": "AI.445",
+   "requires": [
+    "AI.331"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Artificial Intelligence Major chart (IMG_5784.jpeg)"
+  },
+  {
+   "program": "AI",
+   "course": "AI.446",
+   "requires": [
+    "AI.331"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Artificial Intelligence Major chart (IMG_5784.jpeg)"
+  },
+  {
+   "program": "AI",
+   "course": "AI.449",
+   "requires": [
+    "AI.301"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Artificial Intelligence Major chart (IMG_5784.jpeg)"
+  },
+  {
+   "program": "AI",
+   "course": "AI.464",
+   "requires": [
+    "AI.343"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Artificial Intelligence Major chart (IMG_5784.jpeg)"
+  },
+  {
+   "program": "AI",
+   "course": "AI.465",
+   "requires": [
+    "MATH301"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 98,
+   "source": "Artificial Intelligence Major chart (IMG_5784.jpeg)"
+  },
+  {
+   "program": "CS",
+   "course": "MATH102",
+   "requires": [
+    "MATH101"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Computer Science Major chart (1796477728304_image.jpeg)"
+  },
+  {
+   "program": "CS",
+   "course": "CS.212",
+   "requires": [
+    "CS.102"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Computer Science Major chart (1796477728304_image.jpeg)"
+  },
+  {
+   "program": "CS",
+   "course": "CS.103",
+   "requires": [
+    "CS.102"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Computer Science Major chart (1796477728304_image.jpeg)"
+  },
+  {
+   "program": "CS",
+   "course": "CS.211",
+   "requires": [
+    "CS.102"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Computer Science Major chart (1796477728304_image.jpeg)"
+  },
+  {
+   "program": "CS",
+   "course": "ECE202",
+   "requires": [
+    "PHY102"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Computer Science Major chart (1796477728304_image.jpeg)"
+  },
+  {
+   "program": "CS",
+   "course": "MATH301",
+   "requires": [
+    "MATH102"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Computer Science Major chart (1796477728304_image.jpeg)"
+  },
+  {
+   "program": "CS",
+   "course": "CS.251",
+   "requires": [
+    "ECE202"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Computer Science Major chart (1796477728304_image.jpeg)"
+  },
+  {
+   "program": "CS",
+   "course": "AI.230",
+   "requires": [
+    "ECE202"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Computer Science Major chart (1796477728304_image.jpeg)"
+  },
+  {
+   "program": "CS",
+   "course": "AI.201",
+   "requires": [
+    "CS.212"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Computer Science Major chart (1796477728304_image.jpeg)"
+  },
+  {
+   "program": "CS",
+   "course": "CS.231",
+   "requires": [
+    "CS.212"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Computer Science Major chart (1796477728304_image.jpeg)"
+  },
+  {
+   "program": "CS",
+   "course": "IS.220",
+   "requires": [
+    "CS.212"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Computer Science Major chart (1796477728304_image.jpeg)"
+  },
+  {
+   "program": "CS",
+   "course": "IS.311",
+   "requires": [
+    "IS.220"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Computer Science Major chart (1796477728304_image.jpeg)"
+  },
+  {
+   "program": "CS",
+   "course": "CS.341",
+   "requires": [
+    "IS.311",
+    "CS.103"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Computer Science Major chart (1796477728304_image.jpeg)"
+  },
+  {
+   "program": "CS",
+   "course": "CS.351",
+   "requires": [
+    "CS.251"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Computer Science Major chart (1796477728304_image.jpeg)"
+  },
+  {
+   "program": "CS",
+   "course": "CS.381",
+   "requires": [
+    "CS.251"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Computer Science Major chart (1796477728304_image.jpeg)"
+  },
+  {
+   "program": "CS",
+   "course": "CS.302",
+   "requires": [
+    "CS.212",
+    "MATH241"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Computer Science Major chart (1796477728304_image.jpeg)"
+  },
+  {
+   "program": "CS",
+   "course": "CS.321",
+   "requires": [
+    "MATH251",
+    "CS.211"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Computer Science Major chart (1796477728304_image.jpeg)"
+  },
+  {
+   "program": "CS",
+   "course": "IS.341",
+   "requires": [
+    "CS.103"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Computer Science Major chart (1796477728304_image.jpeg)"
+  },
+  {
+   "program": "CS",
+   "course": "AI.343",
+   "requires": [
+    "AI.201",
+    "MATH301"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Computer Science Major chart (1796477728304_image.jpeg)"
+  },
+  {
+   "program": "CS",
+   "course": "CS.383",
+   "requires": [
+    "MATH301",
+    "CS.212"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Computer Science Major chart (1796477728304_image.jpeg)"
+  },
+  {
+   "program": "CS",
+   "course": "AI.414",
+   "requires": [
+    "AI.201",
+    "CS.231"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Computer Science Major chart (1796477728304_image.jpeg)"
+  },
+  {
+   "program": "CS",
+   "course": "CS.411",
+   "requires": [
+    "CS.211",
+    "CS.251"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Computer Science Major chart (1796477728304_image.jpeg)"
+  },
+  {
+   "program": "CS",
+   "course": "CS.482",
+   "requires": [
+    "CS.381"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Computer Science Major chart (1796477728304_image.jpeg)"
+  },
+  {
+   "program": "CS",
+   "course": "CS.481",
+   "requires": [
+    "CS.231",
+    "CS.383"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Computer Science Major chart (1796477728304_image.jpeg)"
+  },
+  {
+   "program": "CS",
+   "course": "CS.499",
+   "requires": [
+    "CS.498"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Computer Science Major chart (1796477728304_image.jpeg)"
+  },
+  {
+   "program": "CS",
+   "course": "CS.452",
+   "requires": [
+    "CS.381"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Computer Science Major chart (1796477728304_image.jpeg)"
+  },
+  {
+   "program": "CS",
+   "course": "CS.484",
+   "requires": [
+    "CS.351"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Computer Science Major chart (1796477728304_image.jpeg)"
+  },
+  {
+   "program": "CS",
+   "course": "CS.311",
+   "requires": [
+    "CS.251"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Computer Science Major chart (1796477728304_image.jpeg)"
+  },
+  {
+   "program": "CS",
+   "course": "CS.312",
+   "requires": [
+    "CS.103"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Computer Science Major chart (1796477728304_image.jpeg)"
+  },
+  {
+   "program": "CS",
+   "course": "CS.371",
+   "requires": [
+    "MATH241",
+    "CS.102"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Computer Science Major chart (1796477728304_image.jpeg)"
+  },
+  {
+   "program": "CS",
+   "course": "CS.441",
+   "requires": [
+    "CS.341"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Computer Science Major chart (1796477728304_image.jpeg)"
+  },
+  {
+   "program": "CS",
+   "course": "CS.442",
+   "requires": [
+    "CS.341"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Computer Science Major chart (1796477728304_image.jpeg)"
+  },
+  {
+   "program": "CS",
+   "course": "CS.451",
+   "requires": [
+    "CS.351"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Computer Science Major chart (1796477728304_image.jpeg)"
+  },
+  {
+   "program": "CS",
+   "course": "IS.321",
+   "requires": [
+    "MATH241"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Computer Science Major chart (1796477728304_image.jpeg)"
+  },
+  {
+   "program": "CS",
+   "course": "IS.322",
+   "requires": [
+    "MATH301",
+    "AI.201"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Computer Science Major chart (1796477728304_image.jpeg)"
+  },
+  {
+   "program": "CS",
+   "course": "IS.431",
+   "requires": [
+    "MATH301",
+    "CS.231"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Computer Science Major chart (1796477728304_image.jpeg)"
+  },
+  {
+   "program": "CS",
+   "course": "AI.483",
+   "requires": [
+    "CS.383",
+    "AI.201"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Computer Science Major chart (1796477728304_image.jpeg)"
+  },
+  {
+   "program": "CS",
+   "course": "AI.464",
+   "requires": [
+    "AI.343"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Computer Science Major chart (1796477728304_image.jpeg)"
+  },
+  {
+   "program": "IS",
+   "course": "MATH102",
+   "requires": [
+    "MATH101"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Information Systems Major chart (1796477640739_image.jpeg)"
+  },
+  {
+   "program": "IS",
+   "course": "CS.212",
+   "requires": [
+    "CS.102"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Information Systems Major chart (1796477640739_image.jpeg)"
+  },
+  {
+   "program": "IS",
+   "course": "CS.103",
+   "requires": [
+    "CS.102"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Information Systems Major chart (1796477640739_image.jpeg)"
+  },
+  {
+   "program": "IS",
+   "course": "CS.211",
+   "requires": [
+    "CS.102"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Information Systems Major chart (1796477640739_image.jpeg)"
+  },
+  {
+   "program": "IS",
+   "course": "ECE202",
+   "requires": [
+    "PHY102"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Information Systems Major chart (1796477640739_image.jpeg)"
+  },
+  {
+   "program": "IS",
+   "course": "MATH301",
+   "requires": [
+    "MATH102"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Information Systems Major chart (1796477640739_image.jpeg)"
+  },
+  {
+   "program": "IS",
+   "course": "CS.251",
+   "requires": [
+    "ECE202"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Information Systems Major chart (1796477640739_image.jpeg)"
+  },
+  {
+   "program": "IS",
+   "course": "AI.230",
+   "requires": [
+    "ECE202"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Information Systems Major chart (1796477640739_image.jpeg)"
+  },
+  {
+   "program": "IS",
+   "course": "AI.201",
+   "requires": [
+    "CS.212"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Information Systems Major chart (1796477640739_image.jpeg)"
+  },
+  {
+   "program": "IS",
+   "course": "CS.231",
+   "requires": [
+    "CS.212"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Information Systems Major chart (1796477640739_image.jpeg)"
+  },
+  {
+   "program": "IS",
+   "course": "IS.220",
+   "requires": [
+    "CS.212"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Information Systems Major chart (1796477640739_image.jpeg)"
+  },
+  {
+   "program": "IS",
+   "course": "IS.311",
+   "requires": [
+    "IS.220"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Information Systems Major chart (1796477640739_image.jpeg)"
+  },
+  {
+   "program": "IS",
+   "course": "CS.341",
+   "requires": [
+    "IS.311",
+    "CS.103"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Information Systems Major chart (1796477640739_image.jpeg)"
+  },
+  {
+   "program": "IS",
+   "course": "CS.351",
+   "requires": [
+    "CS.251"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Information Systems Major chart (1796477640739_image.jpeg)"
+  },
+  {
+   "program": "IS",
+   "course": "CS.381",
+   "requires": [
+    "CS.251"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Information Systems Major chart (1796477640739_image.jpeg)"
+  },
+  {
+   "program": "IS",
+   "course": "AI.342",
+   "requires": [
+    "AI.201",
+    "CS.212"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Information Systems Major chart (1796477640739_image.jpeg)"
+  },
+  {
+   "program": "IS",
+   "course": "IS.341",
+   "requires": [
+    "CS.103"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Information Systems Major chart (1796477640739_image.jpeg)"
+  },
+  {
+   "program": "IS",
+   "course": "IS.322",
+   "requires": [
+    "AI.201",
+    "MATH301"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Information Systems Major chart (1796477640739_image.jpeg)"
+  },
+  {
+   "program": "IS",
+   "course": "IS.321",
+   "requires": [
+    "MATH241"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Information Systems Major chart (1796477640739_image.jpeg)"
+  },
+  {
+   "program": "IS",
+   "course": "IS.421",
+   "requires": [
+    "IS.322"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Information Systems Major chart (1796477640739_image.jpeg)"
+  },
+  {
+   "program": "IS",
+   "course": "IS.402",
+   "requires": [
+    "IS.301"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Information Systems Major chart (1796477640739_image.jpeg)"
+  },
+  {
+   "program": "IS",
+   "course": "IS.431",
+   "requires": [
+    "MATH301",
+    "CS.231"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Information Systems Major chart (1796477640739_image.jpeg)"
+  },
+  {
+   "program": "IS",
+   "course": "IS.432",
+   "requires": [
+    "IS.322"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Information Systems Major chart (1796477640739_image.jpeg)"
+  },
+  {
+   "program": "IS",
+   "course": "IS.499",
+   "requires": [
+    "IS.498"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Information Systems Major chart (1796477640739_image.jpeg)"
+  },
+  {
+   "program": "IS",
+   "course": "IS.466",
+   "requires": [
+    "CS.351"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Information Systems Major chart (1796477640739_image.jpeg)"
+  },
+  {
+   "program": "IS",
+   "course": "CS.371",
+   "requires": [
+    "MATH241",
+    "CS.102"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Information Systems Major chart (1796477640739_image.jpeg)"
+  },
+  {
+   "program": "IS",
+   "course": "CS.312",
+   "requires": [
+    "CS.103"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Information Systems Major chart (1796477640739_image.jpeg)"
+  },
+  {
+   "program": "IS",
+   "course": "CS.441",
+   "requires": [
+    "CS.341"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Information Systems Major chart (1796477640739_image.jpeg)"
+  },
+  {
+   "program": "IS",
+   "course": "CS.442",
+   "requires": [
+    "CS.341"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Information Systems Major chart (1796477640739_image.jpeg)"
+  },
+  {
+   "program": "IS",
+   "course": "CS.482",
+   "requires": [
+    "CS.381"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Information Systems Major chart (1796477640739_image.jpeg)"
+  },
+  {
+   "program": "IS",
+   "course": "CS.484",
+   "requires": [
+    "CS.351"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Information Systems Major chart (1796477640739_image.jpeg)"
+  },
+  {
+   "program": "IS",
+   "course": "IS.343",
+   "requires": [
+    "IS.220"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Information Systems Major chart (1796477640739_image.jpeg)"
+  },
+  {
+   "program": "IS",
+   "course": "IS.361",
+   "requires": [
+    "CS.103"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Information Systems Major chart (1796477640739_image.jpeg)"
+  },
+  {
+   "program": "IS",
+   "course": "IS.411",
+   "requires": [
+    "IS.322"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Information Systems Major chart (1796477640739_image.jpeg)"
+  },
+  {
+   "program": "IS",
+   "course": "IS.413",
+   "requires": [
+    "IS.220"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Information Systems Major chart (1796477640739_image.jpeg)"
+  },
+  {
+   "program": "IS",
+   "course": "IS.462",
+   "requires": [
+    "IS.322"
+   ],
+   "corequisites": [],
+   "min_completed_credits": 0,
+   "source": "Information Systems Major chart (1796477640739_image.jpeg)"
+  },
+  {
+   "program": "IS",
+   "course": "IS.471",
+   "requires": [],
+   "corequisites": [],
+   "min_completed_credits": 98,
+   "source": "Information Systems Major chart (1796477640739_image.jpeg)"
+  }
+ ]
+}
